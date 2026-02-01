@@ -1,0 +1,5 @@
+{
+  "name": "SS Coil Jobwork Planner",
+  "description": "A comprehensive job planner for Stainless Steel Coil service centers. Manage inventory, plan jobs for CTL, Slitting, and Polishing machines, and generate operator job sheets using AI assistance.",
+  "requestFramePermissions": []
+}
